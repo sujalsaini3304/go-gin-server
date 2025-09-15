@@ -1,8 +1,13 @@
 services:
   - type: web
-    name: go-gin-server
+    name: go-gin-server   # change this to your app's name
     env: go
+    plan: free            # free or standard depending on your need
     buildCommand: go build -o main .
     startCommand: ./main
-    plan: free
     autoDeploy: true
+    envVars:
+      - key: GO_ENV
+        value: production
+      - key: PORT
+        value: 10000  # Render provides $PORT, but Gin uses it automatically if set
