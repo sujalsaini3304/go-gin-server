@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: go-gin-server
+    env: go
+    buildCommand: go build -o main .
+    startCommand: ./main
+    plan: free
+    autoDeploy: true
