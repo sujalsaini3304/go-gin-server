@@ -1,4 +1,4 @@
-module go_gin_server
+module github.com/repos/sujalsaini3304/go-gin-server
 
 go 1.24.1
 
